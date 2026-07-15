@@ -40,7 +40,7 @@ public class BasicCalculator {
                 System.out.println("Invalid operator.");
                 return;
         }
-        System.out.println("The final result:");
+        System.out.println("The final esult:");
         System.out.println(num1 + " " + operator + " " + num2 + " = " + result);
     }
 }
